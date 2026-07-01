@@ -1,0 +1,12 @@
+{
+  "name": "project001-feishu-connector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node src/checkConnection.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
